@@ -1,9 +1,8 @@
-angChain Fundamentals
+# LangChain Fundamentals
 
 The 8 building blocks of LangChain, in the order I'd learn them, from a single chat model to an agent. Short explanations, a runnable example, and an animated summary.
 
-![LangChain fundamentals]
-<img width="520" height="520" alt="langchain_fundamentals" src="https://github.com/user-attachments/assets/445bd9d8-3589-4474-9b87-810d853e8273" />
+<img width="420" height="420" alt="langchain_fundamentals" src="https://github.com/user-attachments/assets/445bd9d8-3589-4474-9b87-810d853e8273" />
 
 
 > These are my learning notes, not official documentation. LangChain changes quickly, so check the [official docs](https://docs.langchain.com/oss/python/releases/langchain-v1) before building on any of this.
